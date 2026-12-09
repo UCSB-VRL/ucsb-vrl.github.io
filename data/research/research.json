@@ -22,8 +22,10 @@
       {
         "id": "materials",
         "title": "Materials Science",
-        "imageBefore": "img/research/materials-before.png",
+        "imageBefore": "img/research/materials-sparse-to-dense.png",
         "imageAfter": "img/research/materials-after.png",
+        "labelBefore": "Sparse EBSD sections → Q-RBSA reconstruction",
+        "labelAfter": "Reconstructed EBSD orientation map (Q-RBSA)",
         "description": [
           "We develop physics-aware machine learning for 3D materials microstructure: the arrangement of grains, crystal orientations, phases, and defects that governs how a material deforms and fails. Measuring microstructure in 3D is slow and expensive, and crystallographic data such as electron backscatter diffraction (EBSD) maps are not ordinary images, since every pixel is a crystal orientation with its own symmetry. Our methods build that physics into the learning.",
           "Recent work includes <strong>Q-RBSA</strong>, a quaternion transformer that reconstructs high-resolution 3D EBSD volumes from sparsely sectioned data (<em>npj Computational Materials</em>, 2024); <strong>SG-SRAN</strong>, a compact, symmetry-aware network for EBSD super-resolution that transfers to alloys not seen in training; physics-based EBSD super-resolution (<em>npj Computational Materials</em>, 2022); generative models of 3D grain shapes; and an open Ti-6Al-4V 3D microstructure dataset that received the Best Paper Award at the ICML 2023 SynS &amp; ML workshop.",
