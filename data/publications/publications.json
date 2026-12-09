@@ -1,5 +1,135 @@
 [
     {
+      "id": 297,
+      "title": "Resampling Estimation Based RPC Metadata Verification in Satellite Imagery",
+      "authors": "Chandrakanth Gudavalli, Michael Goebel, Tejaswi Nanjundaswamy, Lakshmanan Nataraj, Shivkumar Chandrasekaran, B.S. Manjunath",
+      "year": 2023,
+      "month": "",
+      "publication_venue": "IEEE Transactions on Information Forensics and Security, 18, 3212–3221",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1109/TIFS.2023.3276640",
+      "category": "recent",
+      "tags": ["forensics", "geospatial"]
+    },
+    {
+      "id": 296,
+      "title": "MalGrid: Visualization of Binary Features in Large Malware Corpora",
+      "authors": "Tajuddin Manhar Mohammed, Lakshmanan Nataraj, Satish Chikkagoudar, Shivkumar Chandrasekaran, B.S. Manjunath",
+      "year": 2022,
+      "month": "Nov",
+      "publication_venue": "IEEE Military Communications Conference (MILCOM 2022), pp. 279–284",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1109/MILCOM55135.2022.10017531",
+      "category": "recent",
+      "tags": ["malware"]
+    },
+    {
+      "id": 295,
+      "title": "SeeTheSeams: Localized Detection of Seam Carving based Image Forgery in Satellite Imagery",
+      "authors": "Chandrakanth Gudavalli, Erik Rosten, Lakshmanan Nataraj, Shivkumar Chandrasekaran, B.S. Manjunath",
+      "year": 2022,
+      "month": "Jun",
+      "publication_venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW 2022), pp. 1–11",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1109/CVPRW56347.2022.00010",
+      "category": "recent",
+      "tags": ["forensics", "geospatial"]
+    },
+    {
+      "id": 294,
+      "title": "Automatic classification and neurotransmitter prediction of synapses in electron microscopy",
+      "authors": "Angela Zhang, S. Shailja, Cezar Borba, Yishen Miao, Michael Goebel, Raphael Ruschel, Kerrianne Ryan, William Smith, B.S. Manjunath",
+      "year": 2022,
+      "month": "Jul",
+      "publication_venue": "Biological Imaging, 2, e6",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1017/S2633903X2200006X",
+      "category": "recent",
+      "tags": ["cell-analysis"]
+    },
+    {
+      "id": 293,
+      "title": "Automated Segmentation and Connectivity Analysis for Normal Pressure Hydrocephalus",
+      "authors": "Angela Zhang, Amil Khan, Saisidharth Majeti, Judy Pham, Christopher Nguyen, Peter Tran, Vikram Iyer, Ashutosh Shelat, Jefferson Chen, B.S. Manjunath",
+      "year": 2022,
+      "month": "Jan",
+      "publication_venue": "BME Frontiers, 2022, 9783128",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.34133/2022/9783128",
+      "category": "recent",
+      "tags": ["biomedical"]
+    },
+    {
+      "id": 292,
+      "title": "Markovian Reeb Graphs for Simulating Spatiotemporal Patterns of Life",
+      "authors": "Anantajit Subrahmanya, Chandrakanth Gudavalli, Connor Levenson, B.S. Manjunath",
+      "year": 2026,
+      "month": "Aug",
+      "publication_venue": "International Conference on Pattern Recognition (ICPR 2026), LNCS 16813, pp. 214–228",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1007/978-3-032-31583-0_15",
+      "category": "recent",
+      "tags": ["geospatial"]
+    },
+    {
+      "id": 291,
+      "title": "PAMDAC: Platform-Agnostic Malware Detection and Classification Based on Binary Features",
+      "authors": "Tajuddin Manhar Mohammed, Chandrakanth Gudavalli, Lakshmanan Nataraj, Satish Chikkagoudar, Shivkumar Chandrasekaran, B.S. Manjunath",
+      "year": 2026,
+      "month": "",
+      "publication_venue": "In Artificial Intelligence Driven Forensics (S. S. Iyengar et al., eds.), Springer Nature, pp. 171–185",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1007/978-3-031-98036-7_9",
+      "category": "recent",
+      "tags": ["malware"]
+    },
+    {
+      "id": 290,
+      "title": "RareSpot+: A Benchmark, Model, and Active Learning Framework for Small and Rare Wildlife in Aerial Imagery",
+      "authors": "Bowen Zhang, Jesse T. Boulerice, Charvi Mendiratta, Nikhil Kuniyil, Satish Kumar, Hila Shamon, B.S. Manjunath",
+      "year": 2026,
+      "month": "Aug",
+      "publication_venue": "International Journal of Computer Vision, 134(8), article 376",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1007/s11263-026-02952-7",
+      "category": "recent",
+      "tags": ["biodiversity"]
+    },
+    {
+      "id": 289,
+      "title": "METAREG: Robust Camera Parameter Estimation by Leveraging Noisy Camera Extrinsics",
+      "authors": "Chandrakanth Gudavalli, Tajuddin Manhar Mohammed, Ananth Vishnu Bhaskar, Elliot Staudt, Cheng Peng, Abhay Yadav, Rama Chellappa, Shivkumar Chandrasekaran, B.S. Manjunath",
+      "year": 2025,
+      "month": "Sep",
+      "publication_venue": "IEEE International Conference on Image Processing (ICIP 2025), pp. 1091–1096",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1109/ICIP55913.2025.11084709",
+      "category": "recent",
+      "tags": ["computer-vision", "geospatial"]
+    },
+    {
+      "id": 288,
+      "title": "CIMGEN: Controlled Satellite Image Manipulation by Finetuning Pretrained Generative Models on Limited Data",
+      "authors": "Chandrakanth Gudavalli, Erik Rosten, Lakshmanan Nataraj, Shivkumar Chandrasekaran, B.S. Manjunath",
+      "year": 2024,
+      "month": "Dec",
+      "publication_venue": "International Conference on Pattern Recognition (ICPR 2024), LNCS 15321, pp. 95–110",
+      "abstract": "",
+      "pdf_link": "#",
+      "doi_link": "https://doi.org/10.1007/978-3-031-78305-0_7",
+      "category": "recent",
+      "tags": ["geospatial", "forensics"]
+    },
+    {
       "id": 287,
       "title": "Symmetry-aware super-resolution of crystal orientation maps via invariant latent-space learning",
       "authors": "Umang Garg, Warren Zamudio, McLean P. Echlin, Samantha H. Daly, Tresa M. Pollock, B.S. Manjunath",
@@ -57,7 +187,7 @@
       "authors": "Bowen Zhang, Jesse T Boulerice, Nikhil Kuniyil, Charvi Mendiratta, Satish Kumar, Hila Shamon, BS Manjunath",
       "year": 2025,
       "month": "Jun",
-      "publication_venue": "arXiv preprint arXiv:2506.19087",
+      "publication_venue": "CV4Animals Workshop at CVPR 2025 (non-archival); arXiv:2506.19087",
       "abstract": "Automated detection of small and rare wildlife in aerial imagery is crucial for effective conservation, yet remains a significant technical challenge. Prairie dogs exemplify this issue: their ecological importance as keystone species contrasts sharply with their elusive presence--marked by small size, sparse distribution, and subtle visual features--which undermines existing detection approaches. To address these challenges, we propose RareSpot, a robust detection framework integrating multi-scale consistency learning and context-aware augmentation. Our multi-scale consistency approach leverages structured alignment across feature pyramids, enhancing fine-grained object representation and mitigating scale-related feature loss. Complementarily, context-aware augmentation strategically synthesizes challenging training instances by embedding difficult-to-detect samples into realistic environmental contexts, significantly boosting model precision and recall. Evaluated on an expert-annotated prairie dog drone imagery benchmark, our method achieves state-of-the-art performance, improving detection accuracy by over 35% compared to baseline methods. Importantly, it generalizes effectively across additional wildlife datasets, demonstrating broad applicability. The RareSpot benchmark and approach not only support critical ecological monitoring but also establish a new foundation for detecting small, rare species in complex aerial scenes.",
       "pdf_link": "#",
       "doi_link": "https://doi.org/10.48550/arXiv.2506.19087",
@@ -107,9 +237,9 @@
       "id": 279,
       "title": "Generalizable deepfake detection with phase-based motion analysis",
       "authors": "Ekta Prashnani, Michael Goebel, BS Manjunath",
-      "year": 2024,
-      "month": "Sep",
-      "publication_venue": "IEEE Transactions on Image Processing",
+      "year": 2025,
+      "month": "",
+      "publication_venue": "IEEE Transactions on Image Processing, 34, 100–112",
       "abstract": "We propose PhaseForensics, a DeepFake (DF) video detection method that uses a phase-based motion representation of facial temporal dynamics. Existing methods that rely on temporal information across video frames for DF detection have many advantages over the methods that only utilize the per-frame features. However, these temporal DF detection methods still show limited cross-dataset generalization and robustness to common distortions due to factors such as error-prone motion estimation, inaccurate landmark tracking, or the susceptibility of the pixel intensity-based features to adversarial distortions and the cross-dataset domain shifts. Our key insight to overcome these issues is to leverage the temporal phase variations in the band-pass frequency components of a face region across video frames. This not only enables a robust estimate of the temporal dynamics in the facial regions, but is also less prone to cross-dataset variations. Furthermore, we show that the band-pass filters used to compute the local per-frame phase form an effective defense against the perturbations commonly seen in gradient-based adversarial attacks. Overall, with PhaseForensics, we show improved distortion and adversarial robustness, and state-of-the-art cross-dataset generalization, with 92.4% video-level AUC on the challenging CelebDFv2 benchmark (a recent state of-the-art method, FTCN, compares at 86.9%).",
       "pdf_link": "#",
       "doi_link": "https://doi.org/10.1109/TIP.2024.3441821",
@@ -121,7 +251,7 @@
       "title": "Wildlifemapper: Aerial image analysis for multi-species detection and identification",
       "authors": "Satish Kumar, Bowen Zhang, Chandrakanth Gudavalli, Connor Levenson, Lacey Hughey, Jared A Stabach, Irene Amoke, Gordon Ojwang, Joseph Mukeka, Stephen Mwiu, Joseph Ogutu, Howard Frederick, BS Manjunath",
       "year": 2024,
-      "month": "",
+      "month": "Jun",
       "publication_venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
       "abstract": "We introduce WildlifeMapper (WM) a flexible model designed to detect locate and identify multiple species in aerial imagery. It addresses the limitations of traditional labor-intensive wildlife population assessments that are central to advancing environmental conservation efforts worldwide. While a number of methods exist to automate this process they are often limited in their ability to generalize to different species or landscapes due to the dominance of homogeneous backgrounds and/or poorly captured local image structures. WM introduces two novel modules that help to capture the local structure and context of objects of interest to accurately localize and identify them achieving a state-of-the-art (SOTA) detection rate of 0.56 mAP. Further we introduce a large aerial imagery dataset with more than 11k Images and 28k annotations verified by trained experts. WM also achieves SOTA performance on 3 other publicly available aerial survey datasets collected across 4 different countries improving mAP by 42%.",
       "pdf_link": "#",
@@ -183,14 +313,14 @@
     },
     {
       "id": 273,
-      "title": "AI-based analysis of the shunt treatment in pre-and post-surgery computed tomography brain scans of iNPH patients",
-      "authors": "S Shailja, Christopher Nguyen, Krithika Thanigaivelan, Vikram Bhagavatula, Jefferson W Chen, BS Manjunath",
-      "year": 2023,
-      "month": "Jul",
-      "publication_venue": "medRxiv",
+      "title": "Artificial Intelligence for Automatic Analysis of Shunt Treatment in Presurgery and Postsurgery Computed Tomography Brain Scans of Patients With Idiopathic Normal Pressure Hydrocephalus",
+      "authors": "S. Shailja, Christopher Nguyen, Krithika Thanigaivelan, Chandrakanth Gudavalli, Vikram Bhagavatula, Jefferson W. Chen, B.S. Manjunath",
+      "year": 2024,
+      "month": "Dec",
+      "publication_venue": "Neurosurgery, 95(6), 1329–1337",
       "abstract": "This study examines whether quantifiable changes can be detected in ventricular volume in Idiopathic Normal Pressure Hydrocephalus (iNPH) patients that undergo ventriculo-peritoneal shunt procedures. There is no known metric that characterizes the change in ventricular volume for iNPH patients after shunt placement. Two de-identified and independent datasets are studied: 45 brain CT scans (24 diagnosed with iNPH and 21 normal elderly individuals) are used to evaluate the effectiveness of our proposed ventricular volume metric as a diagnostic tool for iNPH. The performance of our deep learning model-based metric is compared to the traditional Evan’s Index using ROC analysis. 16 subjects with a total of 50 longitudinal CT scans taken before and after shunt surgery across different imaging centers are studied to quantify the impact of shunt treatment. Clinical symptoms of gait, balance, cognition, and bladder continence are studied with respect to the proposed metric. Our proposed metric achieves high accuracy (0.95), precision (0.96), and recall (0.96) in distinguishing between normal and iNPH subjects, surpassing the performance of the Evan’s Index. This metric allows us to track changes in ventricular volume before and after shunt surgery for 16 subjects. Notably, the 15 subjects with iNPH demonstrate a decrease in ventricular volume post-surgery and a concurrent clinical improvement in their iNPH symptomatology.",
       "pdf_link": "#",
-      "doi_link": "https://doi.org/10.1101/2023.06.28.23292008",
+      "doi_link": "https://doi.org/10.1227/neu.0000000000003015",
       "category": "recent",
       "tags": ["biomedical"]
     },
@@ -200,25 +330,12 @@
       "authors": "ASM Iftekhar, Satish Kumar, R Austin McEver, Suya You, BS Manjunath",
       "year": 2023,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Proc. SPIE 12527, Pattern Recognition and Tracking XXXIV",
       "abstract": "The human-object interaction (HOI) detection task refers to localizing humans, localizing objects, and predicting the interactions between each human-object pair. HOI is considered one of the fundamental steps in truly understanding complex visual scenes. For detecting HOI, it is important to utilize relative spatial configurations and object semantics to find salient spatial regions of images that highlight the interactions between human object pairs. This issue is addressed by the novel self-attention based guided transformer network, GTNet. GTNet encodes this spatial contextual information in human and object visual features via self-attention while achieving state of the art results on both the V-COCO1 and HICO-DET2 datasets.",
       "pdf_link": "#",
       "doi_link": "https://doi.org/10.1117/12.2663936",
       "category": "recent",
       "tags": ["complex-activity"]
-    },
-    {
-      "id": 271,
-      "title": "3D Neuron Morphology Analysis",
-      "authors": "Jiaxiang Jiang, Michael Goebel, Cezar Borba, William Smith, BS Manjunath",
-      "year": 2023,
-      "month": "May",
-      "publication_venue": "Research Square",
-      "abstract": "We consider the problem of finding an accurate representation of neuron shapes, extracting sub-cellular features, and classifying neurons based on neuron shapes. In neuroscience research, the skeleton representation is often used as a compact and abstract representation of neuron shapes. However, existing methods are limited to getting and analyzing”curve”skeletons which can only be applied for tubular shapes. This paper presents a 3D neuron morphology analysis method for more general and complex neuron shapes. First, we introduce the concept of skeleton mesh to represent general neuron shapes and propose a novel method for computing mesh representations from 3D surface point clouds. A skeleton graph is then obtained from skeleton mesh and is used to extract sub-cellular features. Finally, an unsupervised learning method is used to embed the skeleton graph for neuron classification. Extensive experiment results are provided and demonstrate the robustness of our method to analyze neuron morphology.",
-      "pdf_link": "#",
-      "doi_link": "https://doi.org/10.21203/rs.3.rs-2698751/v1",
-      "category": "recent",
-      "tags": ["biomedical"]
     },
     {
       "id": 270,
@@ -238,10 +355,10 @@
       "title": "StressVision: Non-Invasive Stress Detection from Thermal Videos",
       "authors": "Calvin Xia, Vikram Bhagavatula, Jason Moraes, William Peng, Ryan Murakawa-Rubin, Tom Bullock, Satish Kumar, BS Manjunath",
       "year": 2023,
-      "month": "",
-      "publication_venue": "International Foundation for Telemetering",
+      "month": "Oct",
+      "publication_venue": "International Telemetering Conference Proceedings, vol. 58 (2023)",
       "abstract": "Timely and accurate stress detection is crucial for effective healthcare monitoring and intervention. Existing methods for stress detection often rely on invasive or subjective measures, limiting their use. Here, we propose StressVision; a non-invasive and automated transformer-based deep learning approach that uses thermal video analysis to capture and analyze facial thermal patterns, and enables objective and continuous stress detection. We validate our approach by applying StressVision to two datasets comprised of healthy human adult participants who were exposed to an acute stressor (ice-cold water) while thermal video of their faces and electrocardiography were recorded. One of these datasets was collected specifically for the purpose of this work (n=36) and the other dataset was acquired from a previous study (n=42). With StressVision we were able to achieve state-of-the-art stress detection performance, such that stress state could be classified (i.e., stress, no-stress) with accuracy = 0.8748. We make the StressVision source code available on GitHub along with our new dataset, which will serve as a valuable resource for stress-detection research and allow for bench-marking against other methods.",
-      "pdf_link": "#",
+      "pdf_link": "http://hdl.handle.net/10150/670506",
       "doi_link": "#",
       "category": "recent",
       "tags": ["biomedical"]
@@ -265,10 +382,10 @@
       "authors": "Satish Kumar, ASM Iftekhar, Ekta Prashnani, BS Manjunath",
       "year": 2022,
       "month": "Nov",
-      "publication_venue": "British Machine Vision Conference 2022, {BMVC} 2022, London, UK, November 21-24, 2022",
+      "publication_venue": "British Machine Vision Conference (BMVC) 2022",
       "abstract": "This paper describes LOCL (Learning Object Attribute Composition using Localization) that generalizes composition zero shot learning to objects in cluttered and more realistic settings. The problem of unseen Object Attribute (OA) associations has been well studied in the field, however, the performance of existing methods is limited in challenging scenes. In this context, our key contribution is a modular approach to localizing objects and attributes of interest in a weakly supervised context that generalizes robustly to unseen configurations. Localization coupled with a composition classifier significantly outperforms state of the art (SOTA) methods, with an improvement of about 12% on currently available challenging datasets. Further, the modularity enables the use of localized feature extractor to be used with existing OA compositional learning methods to improve their overall performance.",
-      "pdf_link": "#",
-      "doi_link": "https://doi.org/10.48550/arXiv.2210.03780",
+      "pdf_link": "https://bmvc2022.mpi-inf.mpg.de/0037.pdf",
+      "doi_link": "#",
       "category": "recent",
       "tags": ["complex-activity"]
     },
@@ -282,7 +399,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "recent"
+      "category": "recent",
+      "tags": ["biodiversity"]
     },
     {
       "id": 265,
@@ -326,13 +444,14 @@
       "id": 262,
       "title": "Context-Driven Detection of Invertebrate Species in Deep-Sea Video",
       "authors": "R. Austin McEver, Bowen Zhang, Connor Levenson, A S M Iftekhar, B.S. Manjunath",
-      "year": 2022,
+      "year": 2023,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "International Journal of Computer Vision, 131(6), 1367–1388",
       "abstract": "",
       "pdf_link": "#",
-      "doi_link": "#",
-      "category": "archive"
+      "doi_link": "https://doi.org/10.1007/s11263-023-01755-4",
+      "category": "archive",
+      "tags": ["biodiversity"]
     },
     {
       "id": 261,
@@ -535,7 +654,7 @@
       "authors": "Oytun Ulutan, Benjamin Riggan, Nasser Nasrabadi, B.S. Manjunath",
       "year": 2018,
       "month": "Jan",
-      "publication_venue": "",
+      "publication_venue": "Proc. 2018 IEEE Winter Conference on Applications of Computer Vision, pp. 1160-1169, Lake Tahoe, Nevada, March 2018",
       "abstract": "We propose a new order preserving bilinear framework that exploits low-resolution video for person detection in a multi-modal setting using deep neural networks. In this setting cameras are strategically placed such that less robust sensors, e.g. geophones that monitor seismic activity, are located within the field of views (FOVs) of cameras. The primary challenge is being able to leverage sufficient information from videos where there are less than 40 pixels on targets, while also taking advantage of less discriminative information from other modalities, e.g. seismic. Unlike state-of-the-art methods, our bilinear framework retains spatio-temporal order when computing the vector outer products between pairs of features. Despite the high dimensionality of these outer products, we demonstrate that our order preserving bilinear framework yields better performance than recent orderless bilinear models and alternative fusion methods.",
       "pdf_link": "#",
       "doi_link": "https://doi.org/10.48550/arXiv.1712.07721",
@@ -559,7 +678,7 @@
       "id": 244,
       "title": "Scalable Image Informatics",
       "authors": "Dmitry Fedorov, B.S. Manjunath, Christian Lang, Kristiam Kvilekval",
-      "year": 2017,
+      "year": 2018,
       "month": "Dec",
       "publication_venue": "Image and Video Processing and Analysis and Computer Vision",
       "abstract": "Images and video play a major role in scientific discoveries. Significant new advances in imaging science over the past two decades have resulted in new devices and technologies that are able to probe the world at nanoscales to planetary scales. These instruments generate massive amounts of multimodal imaging data. In addition to the raw imaging data, these instruments capture additional critical information—the metadata—that include the imaging context. Further, the experimental conditions are often added manually to such metadata that describe processes that are not implicit in the instrumentation metadata. Despite these technological advances in imaging sciences, resources for curation, distribution, sharing, and analysis of such data at scale are still lacking. Robust image analysis workflows have the potential to transform image-based sciences such as biology, ecology, remote sensing, materials science, and medical imaging. In this context, this chapter presents BisQue, a novel eco-system where scientific image analysis methods can be discovered, tested, verified, refined, and shared among users on a shared, cloud-based infrastructure. The vision of BisQue is to enable large-scale, data-driven scientific explorations. The following sections will discuss the core requirements of such an architecture, challenges in developing and deploying the methods, and will conclude with an application to image recognition using deep learning.",
@@ -587,7 +706,7 @@
       "authors": "Archith John Bency, S. Karthikeyan, Carter De Leo, Santhoshkumar Sunderrajan, and B. S. Manjunath",
       "year": 2017,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Circuits and Systems for Video Technology, pp. 1803-14, Vol. 27 (8), August 2017",
       "abstract": "Humans use context and scene knowledge to easily localize moving objects in conditions of complex illumination changes, scene clutter and occlusions. In this paper, we present a method to leverage human knowledge in the form of annotated video libraries in a novel search and retrieval based setting to track objects in unseen video sequences. For every video sequence, a document that represents motion information is generated. Documents of the unseen video are queried against the library at multiple scales to find videos with similar motion characteristics. This provides us with coarse localization of objects in the unseen video. We further adapt these retrieved object locations to the new video using an efficient warping scheme. The proposed method is validated on in-the-wild video surveillance datasets where we outperform state-of-the-art appearance-based trackers. We also introduce a new challenging dataset with complex object appearance changes. ",
       "pdf_link": "#",
       "doi_link": "https://doi.org/10.48550/arXiv.1602.01890",
@@ -600,7 +719,7 @@
       "authors": "Jason Bunk, Jawadul H. Bappy, Tajuddin Manhar Mohammed, Lakshmanan Nataraj, Arjuna Flenner, B.S. Manjunath, Shivkumar Chandrasekaran, Amit K. Roy-Chowdhury, and Lawrence Peterson",
       "year": 2017,
       "month": "Jul",
-      "publication_venue": "",
+      "publication_venue": "IEEE CVPR Workshop on Media Forensics, pp. 1881-1889, Hawaii, July 2017",
       "abstract": "Resampling is an important signature of manipulated images. In this paper, we propose two methods to detect and localize image manipulations based on a combination of resampling features and deep learning. In the first method, the Radon transform of resampling features are computed on overlapping image patches. Deep learning classifiers and a Gaussian conditional random field model are then used to create a heatmap. Tampered regions are located using a Random Walker segmentation method. In the second method, resampling features computed on overlapping image patches are passed through a Long short-term memory (LSTM) based network for classification and localization. We compare the performance of detection/localization of both these methods. Our experimental results show that both techniques are effective in detecting and localizing digital image forgeries.",
       "pdf_link": "#",
       "doi_link": "https://doi.org/10.48550/arXiv.1707.00433",
@@ -950,11 +1069,12 @@
       "authors": "Dhilung Kirat, Lakshmanan Nataraj, Giovanni Vigna and B.S. Manjunath",
       "year": 2013,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "Proc. Annual Computer Security Applications Conference (ACSAC), Dec. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["malware"]
     },
     {
       "id": 213,
@@ -962,11 +1082,12 @@
       "authors": "S. Karthikeyan, Vignesh Jagadeesh, Renuka Shenoy, Miguel Eckstein and B.S. Manjunath",
       "year": 2013,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Computer Vision, Sydney, Dec. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 212,
@@ -974,11 +1095,12 @@
       "authors": "Jiejun Xu, Vignesh Jagadeesh, Zefeng Ni, Santhoshkumar Sunderrajan and B.S. Manjunath",
       "year": 2013,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transaction on Multimedia, Dec. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 211,
@@ -986,11 +1108,12 @@
       "authors": "Vignesh Jagadeesh, James Anderson, Bryan Jones, Robert Marc, Steven Fisher and B.S. Manjunath",
       "year": 2013,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Image Processing, Nov. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 210,
@@ -998,11 +1121,12 @@
       "authors": "Thomas Kuo, Santhoshkumar Sunderrajan, and B.S. Manjunath",
       "year": 2013,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Computer Vision, Sydney, Dec. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 209,
@@ -1010,11 +1134,12 @@
       "authors": "Lakshmnanan Nataraj, Dhilung Kirat, B.S. Manjunath and Giovanni Vigna",
       "year": 2013,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "Proc. Annual Computer Security Applications Conference Workshop on Next Generation Malware Attacks and Defense, New Orleans, Dec. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["malware"]
     },
     {
       "id": 208,
@@ -1022,11 +1147,12 @@
       "authors": "Vignesh Jagadeesh, James Anderson, Bryan Jones, Robert Marc, Steven K Fisher and B.S Manjunath",
       "year": 2013,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Pattern Recognition Letters, Nov. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 207,
@@ -1034,11 +1160,12 @@
       "authors": "Santhoshkumar Sunderrajan, Jiejun Xu and B.S.Manjunath",
       "year": 2013,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. International Conference on Distributed Smart Cameras, Oct. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 206,
@@ -1046,11 +1173,12 @@
       "authors": "Santhoshkumar Sunderrajan and B.S.Manjunath",
       "year": 2013,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. International Conference on Distributed Smart Cameras, Oct. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 205,
@@ -1058,11 +1186,12 @@
       "authors": "A. Jammalamadaka, S. Banerjee, B.S. Manjunath and K. Kosik",
       "year": 2013,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. BMC Bioinformatics, vol. 14, no. 287, Oct. 2013",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 204,
@@ -1070,11 +1199,12 @@
       "authors": "S. Karthikeyan, Vignesh Jagadeesh and B. S. Manjunath",
       "year": 2013,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing (ICIP), Melbourne, Australia, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 203,
@@ -1082,11 +1212,12 @@
       "authors": "S. Santhoshkumar, S. Karthikeyan and B. S. Manjunath",
       "year": 2013,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing (ICIP), Melbourne, Australia, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 202,
@@ -1094,11 +1225,12 @@
       "authors": "Vignesh Jagadeesh, James Anderson, Bryan Jones, Robert Marc, Steven Fisher and B.S. Manjunath",
       "year": 2013,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proc. International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), Kyoto, Japan, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 201,
@@ -1106,11 +1238,12 @@
       "authors": "S. Karthikeyan, Vignesh Jagadeesh and B. S. Manjunath",
       "year": 2013,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing (ICIP), Melbourne, Australia, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 200,
@@ -1118,11 +1251,12 @@
       "authors": "B. Andres, J. Yarkony, B. S. Manjunath, S. Kirchhoff, E. Turetken, C. C. Fowlkes and H. Pfister",
       "year": 2013,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "International Conference on Energy Minimization Methods in Computer Vision and Pattern Recognition, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 199,
@@ -1134,7 +1268,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 198,
@@ -1142,11 +1277,12 @@
       "authors": "R.H.J. Fick, D. Fedorov, A.H.K. Roeder and B.S. Manjunath",
       "year": 2013,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "Proc. 10th International Symposium on Biomedical Imaging (ISBI), pp. 914-917, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 197,
@@ -1158,19 +1294,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 196,
       "title": "Robust Simultaneous Registration and Segmentation with Sparse Error Reconstruction",
       "authors": "Pratim Ghosh and B.S. Manjunath",
-      "year": 2013,
+      "year": 2012,
       "month": "Feb",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 195,
@@ -1178,11 +1316,12 @@
       "authors": "Diana Delibaltov, S. Karthikeyan, Vignesh Jagadeesh and B. S. Manjunath",
       "year": 2012,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. Asilomar Conference, Monterrey, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 194,
@@ -1190,11 +1329,12 @@
       "authors": "S. Karthikeyan, Swapna Joshi, B.S. Manjunath and Scott Grafton",
       "year": 2012,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings International Conference on Image Processing, Orlando, Florida, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 193,
@@ -1202,11 +1342,12 @@
       "authors": "S. Karthikeyan, Diana Delibaltov, Utkarsh Gaur, Mei Jiang, David Williams and B.S. Manjunath",
       "year": 2012,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings International Conference on Image Processing, Orlando, Florida, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 192,
@@ -1214,11 +1355,12 @@
       "authors": "Vignesh Jagadeesh, B.S. Manjunath, James Anderson, Bryan Jones, Robert Marc and Steven Fisher",
       "year": 2012,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings International Conference on Image Processing, Orlando, Florida, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 191,
@@ -1226,11 +1368,12 @@
       "authors": "Zefeng Ni, Jiejun Xu and B.S. Manjunath",
       "year": 2012,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Proceeding of the Internal Conference on Computer Vision and Pattern Recognition Workshop on Camera Networks and Wide-Area Surveillance, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 190,
@@ -1238,11 +1381,12 @@
       "authors": "K. Eliceiri, M. R. Berthold, I. G. Goldberg, L. Ibanez, B. S. Manjunath, M. E. Martone, R. F. Murphy, H. Peng, A. L. Plant, B. Roysam, N. Stuurmann, J. R. Swedlow, P. Tomancak and A. E. Carpenter",
       "year": 2012,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Nature Methods (9), 697-710, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical", "cyberinfrastructure"]
     },
     {
       "id": 189,
@@ -1250,11 +1394,12 @@
       "authors": "Jiejun Xu, Vishwakarma Singh, Ziyu Guan, B. S. Manjunath",
       "year": 2012,
       "month": "Mar",
-      "publication_venue": "",
+      "publication_venue": "Proc. International Conference on Acoustics, Speech and Signal Processing (ICASSP), Kyoto, Japan, March",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 188,
@@ -1266,7 +1411,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 187,
@@ -1274,11 +1420,12 @@
       "authors": "S. Karthikeyan, Utkarsh Gaur, B.S. Manjunath, and Scott Grafton",
       "year": 2011,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "International Conference on Computer Vision (ICCV) Workshop PERHAPS 2011, Barcelona, Spain, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 186,
@@ -1290,7 +1437,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["malware"]
     },
     {
       "id": 185,
@@ -1298,11 +1446,12 @@
       "authors": "V Jagadeesh, N Vu, B.S. Manjunath",
       "year": 2011,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Medical Image Computing and Computer Assisted Intervention (MICCAI), Toronto, Canada, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 184,
@@ -1314,7 +1463,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 183,
@@ -1322,11 +1472,12 @@
       "authors": "S. Karthikeyan, M.E. Sargin, S. Joshi, B.S. Manjunath and S. Grafton",
       "year": 2011,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proc. International Conference on Image Processing, Brussels, Belgium, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 182,
@@ -1334,11 +1485,12 @@
       "authors": "B. Obara, M. Veeman, J.H. Choi, W. Smith and B.S. Manjunath",
       "year": 2011,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "Microscopy Research and Technique, vol. 74, no. 8, pp. 727-734, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 181,
@@ -1346,11 +1498,12 @@
       "authors": "Lakshmanan Nataraj, S. Karthikeyan, Gregoire Jacob, B.S. Manjunath",
       "year": 2011,
       "month": "Jul",
-      "publication_venue": "",
+      "publication_venue": "International Symposium on Visualization for Cyber Security (VizSec) , July",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["malware"]
     },
     {
       "id": 180,
@@ -1362,7 +1515,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 179,
@@ -1370,11 +1524,12 @@
       "authors": "M.E. Sargin, A. Altinok, B.S. Manjunath and K. Rose",
       "year": 2011,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Image Processing, vol. 20, no. 4, pp. 1023-1035, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 178,
@@ -1382,11 +1537,12 @@
       "authors": "E. Kiris, D. Ventimiglia, M.E. Sargin, M.R. Gaylord, A. Altinok, K. Rose, B.S. Manjunath, M.A. Jordan, L. Wilson and S.C. Feinstein",
       "year": 2011,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "The Journal of Biological Chemistry, vol. 286, no. 16, pp. 14257-14270, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 177,
@@ -1394,11 +1550,12 @@
       "authors": "Diana Delibaltov, Pratim Ghosh, Michael Veeman, William Smith, and B.S. Manjunath",
       "year": 2011,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "Proc. 2011 IEEE International Symposium on Biomedical Imaging (ISBI), Chicago, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 176,
@@ -1406,11 +1563,12 @@
       "authors": "A. Peck, M.E. Sargin, N.E. LaPointe, K. Rose, B.S. Manjunath, S.C. Feinstein, and L. Wilson",
       "year": 2011,
       "month": "Jan",
-      "publication_venue": "",
+      "publication_venue": "Cytoskeleton, vol. 68, pp. 44-55, January",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 175,
@@ -1418,11 +1576,12 @@
       "authors": "Luca Bertelli, Shivkumar Chandrasekaran, Frederic Gibou and B.S. Manjunath",
       "year": 2010,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "International Journal of Computer Vision",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 174,
@@ -1430,11 +1589,12 @@
       "authors": "V Jagadeesh, S Karthikeyan, B.S.Manjunath",
       "year": 2010,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "Indian Conference on Computer Vision, Graphics and Image processing (ICVGIP) 2010, Chennai, India, pp. 178--182, December",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 173,
@@ -1442,11 +1602,12 @@
       "authors": "Carter de Leo and B.S. Manjunath",
       "year": 2010,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Tenth Asian Conference on Computer Vision, Queenstown, New Zealand, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 172,
@@ -1454,11 +1615,12 @@
       "authors": "Diego Piedrahita, Israel Hernandez, Alejandro Lopez-Tobon, Dmitry Fedorov, Boguslaw Obara, B. S. Manjunath, Ryan L. Boudreau, Beverly Davidson, Frank LaFerla, Juan Carlos Gallego-Gomez, Kenneth S. Kosik, and Gloria Patricia Cardona-Gomez",
       "year": 2010,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Journal of Neuroscience, vol. 30, no. 42, pp. 13966-13976, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 171,
@@ -1466,11 +1628,12 @@
       "authors": "Jiejun Xu, Zefeng Ni, Carter De Leo, Thomas Kuo, and B.S. Manjunath",
       "year": 2010,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "ACM Intl. Conference on Multimedia, Workshop on Multimodal Pervasive Video Analysis, Italy",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 170,
@@ -1478,11 +1641,12 @@
       "authors": "L. Nataraj, A. Sarkar and B. S. Manjunath",
       "year": 2010,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Image Processing, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 169,
@@ -1490,11 +1654,12 @@
       "authors": "Vignesh Jagadeesh and B. S. Manjunath",
       "year": 2010,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Image Processing, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 168,
@@ -1502,11 +1667,12 @@
       "authors": "Zefeng Ni, Santhoshkumar Sunderrajan, Amir Rahimi, B. S. Manjunath",
       "year": 2010,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Image Processing, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 167,
@@ -1514,11 +1680,12 @@
       "authors": "Zefeng Ni, Santhoshkumar Sunderrajan, Amir Rahimi, B.S. Manjunath",
       "year": 2010,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Pattern Recognition, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 166,
@@ -1526,11 +1693,12 @@
       "authors": "Pradeep Koulgi, Mehmet Emre Sargin, Kenneth Rose and B. S. Manjunath",
       "year": 2010,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Pattern Recognition, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 165,
@@ -1538,11 +1706,12 @@
       "authors": "M.E. Sargin, P. Ghosh, B. S. Manjunath and K. Rose",
       "year": 2010,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Pattern Recognition, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 164,
@@ -1550,11 +1719,12 @@
       "authors": "Aruna Jammalamadaka, Swapna Joshi, S. Karthikeyan, B.S. Manjunath",
       "year": 2010,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Pattern Recognition, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 163,
@@ -1562,11 +1732,12 @@
       "authors": "Anindya Sarkar, Kaushal Solanki, and B. S. Manjunath",
       "year": 2010,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Information Hiding Workshop 2010, Calgary, Canada",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 162,
@@ -1574,11 +1745,12 @@
       "authors": "Anindya Sarkar, Upamanyu Madhow, and B. S. Manjunath",
       "year": 2010,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Information Forensics and Security, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 161,
@@ -1586,11 +1758,12 @@
       "authors": "Anindya Sarkar, Vishwakarma Singh, Pratim Ghosh, B. S. Manjunath, Ambuj Singh",
       "year": 2010,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Circuits and Systems for Video Technology, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 160,
@@ -1598,11 +1771,12 @@
       "authors": "Thomas Kuo, Zefeng Ni, Carter De Leo, and B.S. Manjunath",
       "year": 2010,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition, IEEE Workshop on Camera Networks",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 159,
@@ -1614,7 +1788,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["malware"]
     },
     {
       "id": 158,
@@ -1622,11 +1797,12 @@
       "authors": "Pratim Ghosh, M.E. Sargin, B.S. Manjunath",
       "year": 2010,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 157,
@@ -1634,11 +1810,12 @@
       "authors": "Swapna Joshi, S. Karthikeyan, B. S. Manjunath, Scott Grafton and Kent A. Kiehl",
       "year": 2010,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 156,
@@ -1646,11 +1823,12 @@
       "authors": "A.H.K. Roeder , V. Chickarmane, A.Cunha, B. Obara, B.S. Manjunath and E.M. Meyerowitz",
       "year": 2010,
       "month": "May",
-      "publication_venue": "",
+      "publication_venue": "PLoS Biology, vol. 8, issue 5, May",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 155,
@@ -1658,11 +1836,12 @@
       "authors": "E. Moxley, T. Mei and B. S. Manjunath",
       "year": 2010,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Multimedia, vol. 12, no. 3, pp. 184-193, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 154,
@@ -1670,11 +1849,12 @@
       "authors": "Laura E. Boucheron, B. S. Manjunath, and Neal R. Harvey",
       "year": 2010,
       "month": "Mar",
-      "publication_venue": "",
+      "publication_venue": "Proc. of IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP’10), Dallas, Texas, March",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 153,
@@ -1682,11 +1862,12 @@
       "authors": "Kristian Kvilekval, Dmitry Fedorov, Boguslaw Obara, Ambuj Singh and B.S. Manjunath",
       "year": 2010,
       "month": "Feb",
-      "publication_venue": "",
+      "publication_venue": "Bioinformatics, vol. 26, no. 4, pp. 544-552, February",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical", "cyberinfrastructure"]
     },
     {
       "id": 152,
@@ -1694,11 +1875,12 @@
       "authors": "Pratim Ghosh, Luca Bertelli, Baris Sumengen, and B.S. Manjunath",
       "year": 2010,
       "month": "Feb",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Image Processing, vol. 19, no. 2, pp. 478-490, February",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 151,
@@ -1706,11 +1888,12 @@
       "authors": "L. Nataraj, A. Sarkar and B. S. Manjunath",
       "year": 2010,
       "month": "Jan",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of SPIE, 2010, Media Forensics and Security, vol. 7541, pp. 75410I-75410I-11, January",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 150,
@@ -1718,11 +1901,12 @@
       "authors": "Anindya Sarkar and B. S. Manjunath",
       "year": 2010,
       "month": "Jan",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of SPIE, 2010, Media Forensics and Security, vol. 7541, pp. 754113-754113-6, January",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 149,
@@ -1734,7 +1918,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 148,
@@ -1742,11 +1927,12 @@
       "authors": "A. Sarkar and B. S. Manjunath",
       "year": 2009,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "International Conference on Image Processing, 2009, Cairo, Egypt, pp. 3653 - 3656, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 147,
@@ -1754,11 +1940,12 @@
       "authors": "L. Nataraj, A. Sarkar and B. S. Manjunath",
       "year": 2009,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "International Conference on Image Processing, 2009, Cairo, Egypt, pp. 1493-1496, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 146,
@@ -1766,11 +1953,12 @@
       "authors": "Elisa Drelie Gelasca, Boguslaw Obara, Dmitry Fedorov, Kristian Kvilekval and B. S. Manjunath",
       "year": 2009,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "BMC Bioinformatics, vol. 10, no. 1, pp. 368, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 145,
@@ -1778,11 +1966,12 @@
       "authors": "Zefeng Ni, Dong Tian, Sitaram Bhagavathy, Joan Llach and B. S. Manjunath",
       "year": 2009,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Image Processing, 2009, Cairo, Egypt, pp. 513-516, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 144,
@@ -1790,11 +1979,12 @@
       "authors": "M.E. Sargin, L. Bertelli, B.S. Manjunath and K. Rose",
       "year": 2009,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "2th IEEE International Conference on Computer Vision,, Kyoto, Japan, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 143,
@@ -1802,11 +1992,12 @@
       "authors": "Pratim Ghosh, Mehmet Emre Sargin, and B.S. Manjunath",
       "year": 2009,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "12th IEEE International Conference on Computer Vision, Kyoto, Japan, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 142,
@@ -1818,7 +2009,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cyberinfrastructure"]
     },
     {
       "id": 141,
@@ -1826,11 +2018,12 @@
       "authors": "Anindya Sarkar, Lakshmanan Nataraj and B. S. Manjunath",
       "year": 2009,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "11th ACM Workshop on Multimedia and Security, Princeton, New Jersey, pp. 107-116, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 140,
@@ -1842,7 +2035,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 139,
@@ -1854,7 +2048,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cyberinfrastructure"]
     },
     {
       "id": 138,
@@ -1862,11 +2057,12 @@
       "authors": "J. Kleban, E. Moxley, J. Xu, and B. S. Manjunath",
       "year": 2009,
       "month": "Jul",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of ACM Conference on Image and Video Retrieval, Greece, July",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 137,
@@ -1874,11 +2070,12 @@
       "authors": "E. Moxley, J. Kleban, J. Xu, and B. S. Manjunath",
       "year": 2009,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of IEEE International Conference on Multimedia and Expo, New York, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 136,
@@ -1890,7 +2087,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 135,
@@ -1902,7 +2100,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 134,
@@ -1914,7 +2113,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 133,
@@ -1922,11 +2122,12 @@
       "authors": "Alphan Altinok, Erkan Kiris, Emre Sargin, Leslie Wilson, Stuart C. Feinstein, B.S. Manjunath and Kenneth Rose",
       "year": 2008,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "38th Annual Meeting of Society for Neuroscience (SfN), Washington, DC, USA, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 132,
@@ -1934,11 +2135,12 @@
       "authors": "E. Kiris, M. R. Gaylord, D. Ventimiglia, A. Altinok, M.E. Sargin, K. Rose, B.S. Manjunath, M. A. Jordan, L. Wilson and S. C. Feinstein",
       "year": 2008,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "38th Annual Meeting of Society for Neuroscience (SfN), Washington, DC, USA, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 131,
@@ -1946,11 +2148,12 @@
       "authors": "Marco Zuliani, Luca Bertelli, B. S. Manjunath",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing, San Diego, CA, pp. 493-496, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 130,
@@ -1958,11 +2161,12 @@
       "authors": "Anindya Sarkar, Lakshmanan Nataraj, B. S. Manjunath, Upamanyu Madhow",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing, San Diego, CA, pp. 1292-1295, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 129,
@@ -1970,11 +2174,12 @@
       "authors": "Elisa Drelie Gelasca, Jiyun Byun, Boguslaw Obara, B.S. Manjunath",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Image Processing, San Diego, CA, pp. 1816-1819, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 128,
@@ -1986,7 +2191,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 127,
@@ -1994,11 +2200,12 @@
       "authors": "Luca Bertelli, Pratim Ghosh, B. S. Manjunath, Frederic Gibou",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing, San Diego, CA, pp. 3052-3055, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 126,
@@ -2006,11 +2213,12 @@
       "authors": "Emily Moxley, Jim Kleban and B.S. Manjunath",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "ACM International Conference on Multimedia Information Retrieval (MIR2008), Vancouver, Canada, pp. 24-30, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 125,
@@ -2018,11 +2226,12 @@
       "authors": "Michael J. Quinn, Thomas Kuo and B.S. Manjunath",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing, San Diego, CA, pp. 1976-1979, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 124,
@@ -2030,11 +2239,12 @@
       "authors": "M.E. Sargin, A. Altinok, K. Rose, B.S. Manjunath",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing, San Diego, CA, pp. 2552-2555, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 123,
@@ -2042,11 +2252,12 @@
       "authors": "Nhat Vu and B.S. Manjunath",
       "year": 2008,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE International Conference on Image Processing, San Diego, CA, pp. 725-728, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 122,
@@ -2058,7 +2269,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 121,
@@ -2066,11 +2278,12 @@
       "authors": "Laura E. Boucheron, Neal R. Harvey and B.S. Manjunath",
       "year": 2007,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. International Symposium on Visual Computing (ISVC), Lake Tahoe, Nevada/California, pp. 208-219, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 120,
@@ -2078,11 +2291,12 @@
       "authors": "A. Altinok, E. Sargin, E. Kiris, L. Wilson, S. C. Feinstein, B.S. Manjunath and K. Rose",
       "year": 2007,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Society for Neuroscience (SfN), San Diego, CA, USA, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 119,
@@ -2090,11 +2304,12 @@
       "authors": "Alphan Altinok, B. S. Manjunath and Kenneth Rose",
       "year": 2007,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Asilomar Conference on Signals, Systems and Computers (ACSSC), Monterey, CA, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 118,
@@ -2102,11 +2317,12 @@
       "authors": "E. Kiris, M. R. Gaylord, J. Reifert, M.E. Sargin, A. Altinok, K. Rose, B.S. Manjunath, M. A. Jordan, L. Wilson and S. C. Feinstein",
       "year": 2007,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Society for Neuroscience (SfN), San Diego, CA, USA, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 117,
@@ -2114,11 +2330,12 @@
       "authors": "E. Drelie Gelasca, S. Joshi, J. Kleban, S. Mangiat, B.S. Manjunath, E. Moxley, A. Sarkar, and J. Xu",
       "year": 2007,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of the TRECVID 2007 Workshop, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 116,
@@ -2126,11 +2343,12 @@
       "authors": "Luca Bertelli, Marco Zuliani and B.S. Manjunath",
       "year": 2007,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of the IEEE Intl. Conference on Computer Vision (ICCV07), Rio de Janeiro, Brazil, Oct",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 115,
@@ -2138,11 +2356,12 @@
       "authors": "Pratim Ghosh, E. Drelie Gelasca, K.R. Ramakrisnan and B.S. Manjunath",
       "year": 2007,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Book Chapter in Platinum Jubilee Volume, Indian Statistical Institute, Kolkata, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 114,
@@ -2154,7 +2373,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 113,
@@ -2162,11 +2382,12 @@
       "authors": "M. E. Sargin, A. Altinok, K. Rose and B.S. Manjunath",
       "year": 2007,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of the IEEE Intl. Conference on Image Processing (ICIP ‘07), San Antonio, TX, Sept",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 112,
@@ -2174,23 +2395,25 @@
       "authors": "Luca Bertelli, Jiyun Byun and B.S. Manjunath",
       "year": 2007,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of the IEEE Intl. Conference on Image Processing (ICIP ‘07), San Antonio, TX, Sept",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 111,
       "title": "Texture-based pattern retrieval from image databases",
       "authors": "B. S. Manjunath and W. Y. Ma",
-      "year": 2007,
+      "year": 1996,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Multimedia Tools and Applications, Vol. 2(1), January, pp. 35-52, December",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 110,
@@ -2198,11 +2421,12 @@
       "authors": "Vebjorn Ljosa and Ambuj K. Singh",
       "year": 2006,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "IEEE International Conference on Data Mining (ICDM 2006), pp. 980–985",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 109,
@@ -2210,11 +2434,12 @@
       "authors": "S. Bhagavathy and B. S. Manjunath",
       "year": 2006,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Geoscience and Remote Sensing, vol. 44, no. 12, pp. 3706-3715, December",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 108,
@@ -2226,7 +2451,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 107,
@@ -2234,11 +2460,12 @@
       "authors": "K. Solanki, U. Madhow, B. S. Manjunath, S. Chandrasekaran and I. El-Khalil",
       "year": 2006,
       "month": "Dec",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Information Forensics and Security, Vol. 1, No. 4, pp. 464-478, December",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 106,
@@ -2250,7 +2477,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 105,
@@ -2262,7 +2490,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 104,
@@ -2270,11 +2499,12 @@
       "authors": "K. Sullivan, K. Solanki, B.S. Manjunath, U. Madhow and S. Chandrasekaran",
       "year": 2006,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of IEEE Intl. Conference on Image Processing, Atlanta, GA, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 103,
@@ -2282,11 +2512,12 @@
       "authors": "K. Solanki, K. Sullivan, U. Madhow, B. S. Manjunath and S. Chandrasekaran",
       "year": 2006,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of IEEE Intl. Conference on Image Processing, Atlanta, GA, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 102,
@@ -2294,11 +2525,12 @@
       "authors": "Dmitry Fedorov, Baris Sumengen and B. S. Manjunath",
       "year": 2006,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of IEEE Intl. Conference on Image Processing, Atlanta, GA, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 101,
@@ -2306,11 +2538,12 @@
       "authors": "Luca Bertelli, Baris Sumengen, B.S. Manjunath",
       "year": 2006,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of IEEE Intl. Conerence on Image Processing, Atlanta, GA, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 100,
@@ -2322,7 +2555,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 99,
@@ -2330,11 +2564,12 @@
       "authors": "Pratim Ghosh, B.S. Manjunath and K.R. Ramakrishnan",
       "year": 2006,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Proceedings of IEEE Intl. Conference on Visual Information Engineering (VIE 2006), Bangalore, India, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 98,
@@ -2346,19 +2581,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 97,
       "title": "Utility of multispectral imaging for nuclear classification of routine clinical histopathology imagery",
       "authors": "Laura E. Boucheron, Neal R. Harvey and B. S. Manjunath",
-      "year": 2006,
+      "year": 2007,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "BMC Cell Biology, BioMed Central, vol. 8, July",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 96,
@@ -2366,11 +2603,12 @@
       "authors": "Vebjorn Ljosa and Ambuj K. Singh",
       "year": 2006,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "Workshop on Multiscale Biological Imaging, Data Mining & Informatics, pp. 39–40",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 95,
@@ -2382,7 +2620,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 94,
@@ -2390,11 +2629,12 @@
       "authors": "Jiyun Byun, Mark R. Verardo, Baris Sumengen, Geoffrey P. Lewis, B. S. Manjunath and Steven K. Fisher",
       "year": 2006,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "Molecular Vision, Vol. 12, pp. 949-960",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 93,
@@ -2402,11 +2642,12 @@
       "authors": "Alphan Altinok, Motaz El-Saban, Austin Peck, Leslie Wilson, Stuart Feinstein, B.S Manjunath and Kenneth Rose",
       "year": 2006,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Intl . Conf. Computer Vision and Pattern Recognition (CVPR), New York, NY, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 92,
@@ -2414,11 +2655,12 @@
       "authors": "Baris Sumengen, Luca Bertelli and B.S. Manjunath",
       "year": 2006,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE CVPR Workshop on Perceptual Organization in Computer Vision (POCV), New York, NY, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 91,
@@ -2426,11 +2668,12 @@
       "authors": "K. Sullivan, U. Madhow, S. Chandrasekaran and B.S. Manjunath",
       "year": 2006,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Trans. Information Security and Forensics, Vol. 1(2), pp. 275-287, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 90,
@@ -2438,11 +2681,12 @@
       "authors": "S. K. Fisher, J. Byun, D. Fedorov, N. Vu, B. Sumengen, M. Verardo, G. P. Lewis and B. S. Manjunath",
       "year": 2006,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "Association for Research in Vision and Opthalmology (ARVO), Fort Lauderdale, FL, May",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 89,
@@ -2454,7 +2698,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 88,
@@ -2466,7 +2711,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 87,
@@ -2478,7 +2724,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 86,
@@ -2486,11 +2733,12 @@
       "authors": "J. Byun, N. Vu, B. Sumengen and B. S. Manjunath",
       "year": 2006,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "IEEE Intl. Symposium on Biomedical Imaging (ISBI), Crystal City, CA, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 85,
@@ -2502,7 +2750,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 84,
@@ -2510,11 +2759,12 @@
       "authors": "B. Sumengen and B. S. Manjunath",
       "year": 2006,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "IEEE Trans. Pattern Analysis and Machine Intelligence (PAMI), vol. 28, no. 4, pp. 509-521, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 83,
@@ -2522,11 +2772,12 @@
       "authors": "Motaz El-Saban, Alphan Altinok, Austin Peck, Charles Kenney, Stuart Feinstein, Leslie Wilson, Kenneth Rose and B.S Manjunath",
       "year": 2006,
       "month": "Apr",
-      "publication_venue": "",
+      "publication_venue": "IEEE Intl. Symposium on Biomedical Imaging (ISBI), Crystal City, CA, April",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 82,
@@ -2538,7 +2789,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 81,
@@ -2546,11 +2798,12 @@
       "authors": "Motaz El-Saban",
       "year": 2006,
       "month": "Mar",
-      "publication_venue": "",
+      "publication_venue": "Ph.D. dissertation, Electrical and Computer Engineering, UC Santa Barbara",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 80,
@@ -2562,7 +2815,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 79,
@@ -2574,7 +2828,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 78,
@@ -2586,7 +2841,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 77,
@@ -2598,7 +2854,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 76,
@@ -2610,7 +2867,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 75,
@@ -2622,7 +2880,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 74,
@@ -2634,7 +2893,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 73,
@@ -2642,11 +2902,12 @@
       "authors": "K. Solanki, K. Sullivan, U. Madhow, B. S. Manjunath and S. Chandrasekaran",
       "year": 2005,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "IEEE Intl. Conf. Image Processing, Genoa, Italy, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["forensics"]
     },
     {
       "id": 72,
@@ -2654,11 +2915,12 @@
       "authors": "B. Sumengen and B. S. Manjunath",
       "year": 2005,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "European Signal Processing Conference (EUSIPCO), September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 71,
@@ -2666,11 +2928,12 @@
       "authors": "M. Zuliani, C. S. Kenney and B. S. Manjunath",
       "year": 2005,
       "month": "Sep",
-      "publication_venue": "",
+      "publication_venue": "IEEE Intl. Conf. Image Processing, Genoa, Italy, September",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 70,
@@ -2682,19 +2945,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 69,
       "title": "Image indexing using a texture dictionary",
       "authors": "W. Y. Ma and B. S. Manjunath",
-      "year": 2005,
+      "year": 1995,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. SPIE Conf. on Image Storage and Archiving Systems, Vol. 2606, pp. 288-298, Philadelphia, PA, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 68,
@@ -2706,19 +2971,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 67,
       "title": "The WWW prototype of the Alexandria digital library",
       "authors": "D. Andresen, L. Carver, R. Dolin, C. Fischer, J. Frew, M. Goodchild, O. Ibarra, R. Kothuri, M. Larsgaard, B.S. Manjunath, D. Nebert, J. Simpson, T. Smith, T. Yang and Q. Zheng",
-      "year": 2005,
+      "year": 1995,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "Proc. of International Symp. on Digital Libraries 1995, pp. 17-27, Tsukuba, Ibaraki, Japan, August 22-25",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial", "cyberinfrastructure"]
     },
     {
       "id": 66,
@@ -2730,7 +2997,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 65,
@@ -2742,7 +3010,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 64,
@@ -2754,7 +3023,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 63,
@@ -2766,7 +3036,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 62,
@@ -2778,7 +3049,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 61,
@@ -2790,7 +3062,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 60,
@@ -2802,19 +3075,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 59,
       "title": "Image Fusion Using Wavelets",
       "authors": "H. Li, B.S. Manjunath, and S.K. Mitra",
-      "year": 2005,
+      "year": 1995,
       "month": "May",
-      "publication_venue": "",
+      "publication_venue": "Computer Vision, Graphics & Image Processing: Graphical Models and Image Processing, Vol. 57(3), pp. 235-245, May",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 58,
@@ -2826,19 +3101,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 57,
       "title": "A contour-based approach to multisensor image registration",
       "authors": "N. Strobel, S. K. Mitra and B. S. Manjunath",
-      "year": 2005,
+      "year": 1995,
       "month": "Mar",
-      "publication_venue": "",
+      "publication_venue": "IEEE Trans. Image Processing, Vol. 4(3), pp. 320-334, March",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 56,
@@ -2850,7 +3127,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 55,
@@ -2862,7 +3140,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 54,
@@ -2874,19 +3153,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 53,
       "title": "Adaptive filtering and indexing for image databases",
       "authors": "A. D. Alexandrov, W. Y. Ma, A. El Abbadi and B. S. Manjunath",
-      "year": 2005,
+      "year": 1995,
       "month": "Feb",
-      "publication_venue": "",
+      "publication_venue": "Proc. SPIE Conf. on Storage and Retrieval for Image and Video Databases, Vol. 2420, pp. 12-23, San Jose, CA, February",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 52,
@@ -2894,11 +3175,12 @@
       "authors": "H. Li, B. S. Manjunath and S. K. Mitra",
       "year": 1994,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. 1st International Conf. on Image Processing (ICIP 94), Austin, TX, pp. 51-55, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 51,
@@ -2906,11 +3188,12 @@
       "authors": "W. Y. Ma and B. S. Manjunath",
       "year": 1994,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. 28th Asilomar Conf. on Signals, Systems and Computers, Pacific Grove, CA, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 50,
@@ -2918,11 +3201,12 @@
       "authors": "B. S. Manjunath and W. Y. Ma",
       "year": 1994,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "Proc. ISMM International Conf. on Multimedia Systems and Applications, Honolulu, HI, pp. 6-9, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 49,
@@ -2930,11 +3214,12 @@
       "authors": "H. Li, B. S. Manjunath and S. K. Mitra",
       "year": 1993,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE 1993 Conf. on Medical Imaging, San Francisco, CA, pp. 1744-1748, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 48,
@@ -2942,11 +3227,12 @@
       "authors": "H. Li, B. S. Manjunath and S. K. Mitra",
       "year": 1993,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. 27th Asilomar Conf. on Signals, Systems and Computers, Pacific Grove, CA, pp. 568-572, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 47,
@@ -2954,11 +3240,12 @@
       "authors": "C. Tsai, B. S. Manjunath and J.Crues",
       "year": 1993,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE 1993 Conf. on Medical Imaging, San Francisco, CA, pp. 1307-1311, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 46,
@@ -2966,11 +3253,12 @@
       "authors": "B. S. Manjunath and R. Chellappa",
       "year": 1993,
       "month": "Jan",
-      "publication_venue": "",
+      "publication_venue": "IEEE Trans. on Neural Networks, Vol. 4, No. 1, pp. 96-108, January",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 45,
@@ -2978,11 +3266,12 @@
       "authors": "B. S. Manjunath",
       "year": 1992,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. 26th Asilomar Conf. on Signals, Systems and Computers, pp. 796-800, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 44,
@@ -2990,11 +3279,12 @@
       "authors": "H. Li, B. S. Manjunath and S. K. Mitra",
       "year": 1992,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "Proc. 26th Asilomar Conf. on Signals, Systems and Computers, pp. 182-186, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["geospatial"]
     },
     {
       "id": 43,
@@ -3002,11 +3292,12 @@
       "authors": "B. S. Manjunath, Chandra Shekhar, R. Chellappa and C. von der Malsburg",
       "year": 1992,
       "month": "Aug",
-      "publication_venue": "",
+      "publication_venue": "Proc. 11th IAPR International Conf. on Pattern Recognition, The Hague, Netherlands, pp. 208-212, August",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 42,
@@ -3014,11 +3305,12 @@
       "authors": "B. S. Manjunath, R. Chellappa and C. von der Malsburg",
       "year": 1992,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE Conf. on Computer Vision and Pattern Recognition, Champaign, IL, pp. 373-378, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 41,
@@ -3030,7 +3322,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 40,
@@ -3038,11 +3331,12 @@
       "authors": "Qinfen Zheng, R. Chellappa and B. S. Manjunath",
       "year": 1991,
       "month": "Oct",
-      "publication_venue": "",
+      "publication_venue": "25th Asilomar Conf. on Signals, Systems and Computers, San Jose, CA, pp. 1057-1061, October",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 39,
@@ -3054,7 +3348,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 38,
@@ -3062,11 +3357,12 @@
       "authors": "B. S. Manjunath and R. Chellappa",
       "year": 1991,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "Proc. IEEE Conf. on Computer Vision and Pattern Recognition, Hawaii, pp. 358-363, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 37,
@@ -3074,11 +3370,12 @@
       "authors": "B. S. Manjunath and R. Chellappa",
       "year": 1991,
       "month": "May",
-      "publication_venue": "",
+      "publication_venue": "IEEE Trans. Pattern Analysis and Machine Intelligence, Vol. 13(5), pp. 478-482, May",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 36,
@@ -3086,11 +3383,12 @@
       "authors": "B. S. Manjunath, T. Simchony and R. Chellappa",
       "year": 1990,
       "month": "Jun",
-      "publication_venue": "",
+      "publication_venue": "IEEE Trans. Acoustics, Speech and Signal Processing, Vol. 38(6), pp. 1039-1049, June",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 35,
@@ -3098,23 +3396,25 @@
       "authors": "B. S. Manjunath and R.Chellappa",
       "year": 1988,
       "month": "Nov",
-      "publication_venue": "",
+      "publication_venue": "Proc. Asilomar Conf. on Signals and Systems, November",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 34,
       "title": "Markov Random Fields and Neural Networks with applications to Early Vision Problems",
       "authors": "A. Rangarajan, R. Chellappa and B. S. Manjunath",
-      "year": null,
+      "year": 1991,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Artificial Neural Networks and Statistical Pattern Recognition, I. Sethi, Editor, Elsevier Science Publishers, pp. 155-174",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 33,
@@ -3126,7 +3426,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 32,
@@ -3138,7 +3439,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 31,
@@ -3150,31 +3452,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
-    },
-    {
-      "id": 30,
-      "title": "Model based texture segmentation and classification",
-      "authors": "R. Chellappa, R. L. Kashyap and B. S. Manjunath",
-      "year": null,
-      "month": "",
-      "publication_venue": "",
-      "abstract": "",
-      "pdf_link": "#",
-      "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 29,
       "title": "Texture classification and Segmentation: Tribulations Triumphs and Tributes",
       "authors": "R. Chellappa and B. S. Manjunath",
-      "year": null,
+      "year": 2001,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Foundations of Image Understanding, L. Davis, Ed. Kluwer Academic Publishers",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 28,
@@ -3186,7 +3478,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 27,
@@ -3198,19 +3491,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 26,
       "title": "Multiband Techniques for Texture Classification and Segmentation",
       "authors": "B. S. Manjunath, G. M. Haley and W. Y. Ma",
-      "year": null,
+      "year": 2000,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Handbook of Image and Video Processing, Al Bovik, Editor",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 25,
@@ -3222,7 +3517,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 24,
@@ -3234,19 +3530,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 23,
       "title": "Image Texture",
       "authors": "B. S. Manjunath and R. Chellappa",
-      "year": null,
+      "year": 1999,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Encyclopedia of Electrical Engineering, J. Webster, Ed",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 22,
@@ -3258,31 +3556,34 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 21,
       "title": "Condition theory for image registration and post-registration error estimation",
       "authors": "C. Kenney, B. S. Manjunath, M. Zuliani and K. Solanki",
-      "year": null,
+      "year": 2011,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "in ‘Image Registration for Remote Sensing’ edited by Jacqueline LeMoigne, Nathan Netanyahu and Roger Eastman, Cambridge University Press, 2011",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 20,
       "title": "Region of Interest Extraction and Virtual Camera Control Based on Panoramic Video Capturing",
       "authors": "Xinding Sun, Jonathan Foote, Don Kimber, B. S. Manjunath",
-      "year": null,
+      "year": 2004,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "IEEE Transactions on Multimedia. vol. 7, no. 5, pp. 981-990",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 19,
@@ -3294,7 +3595,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 18,
@@ -3306,7 +3608,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 17,
@@ -3318,7 +3621,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 16,
@@ -3330,7 +3634,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 15,
@@ -3342,7 +3647,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biodiversity"]
     },
     {
       "id": 14,
@@ -3354,7 +3660,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 13,
@@ -3366,31 +3673,34 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 12,
       "title": "Image Retrieval in Digital Libraries",
       "authors": "B.S. Manjunath, D. Forsyth, Y. Deng, W.Y. Ma, C. Carlson, S. Loffe, S.J. Belongie and J. Malik",
-      "year": null,
+      "year": 2000,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Multimedia Systems, Standards, and Networks, A. Puri and T. Chen, Eds",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 11,
       "title": "Model-Based Texture Segmentation and Classification",
       "authors": "R. Chellappa, R.L. Kashyap and B.S. Manjunath",
-      "year": null,
+      "year": 1992,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Handbook of Pattern Recognition and Computer Vision, C.H. Chen, L.F. Pau, and P.S.P. Wang, Eds., World Scientific Publishing Company",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 10,
@@ -3402,19 +3712,21 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 9,
       "title": "Texture Features for Image Retrieval",
       "authors": "B. S. Manjunath and W. Ma",
-      "year": null,
+      "year": 2002,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Image Databases: Search and Retrieval of Digital Imagery, V. Castelli and L. D. Bergman, Eds. Wiley Publishing",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 8,
@@ -3426,7 +3738,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 7,
@@ -3438,7 +3751,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 6,
@@ -3450,7 +3764,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     },
     {
       "id": 5,
@@ -3462,7 +3777,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["cell-analysis"]
     },
     {
       "id": 4,
@@ -3474,7 +3790,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 3,
@@ -3486,7 +3803,8 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["biomedical"]
     },
     {
       "id": 2,
@@ -3498,18 +3816,20 @@
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["complex-activity"]
     },
     {
       "id": 1,
       "title": "Texture segmentation with neural networks",
       "authors": "R. Chellappa, B. S. Manjunath and T. Simchony",
-      "year": null,
+      "year": 1992,
       "month": "",
-      "publication_venue": "",
+      "publication_venue": "Neural Networks in Signal Processing, B. Kosko, Ed., Prentice Hall, pp. 37-61",
       "abstract": "",
       "pdf_link": "#",
       "doi_link": "#",
-      "category": "archive"
+      "category": "archive",
+      "tags": ["computer-vision"]
     }
   ]
