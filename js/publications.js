@@ -208,6 +208,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                 ` : ''}
                                 <div class="publication-links">
                                     ${pub.doi_link && pub.doi_link !== '#' ? `<a href="${pub.doi_link}">DOI</a>` : ''}
+                                    ${pub.pdf_link && pub.pdf_link !== '#' ? `<a href="${pub.pdf_link}">PDF</a>` : ''}
                                 </div>
                             </div>
                         `).join('')}

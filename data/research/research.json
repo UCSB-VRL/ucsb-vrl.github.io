@@ -22,10 +22,14 @@
       {
         "id": "materials",
         "title": "Materials Science",
-        "imageBefore": "img/research/materials-before.png",
+        "imageBefore": "img/research/materials-sparse-to-dense.png",
         "imageAfter": "img/research/materials-after.png",
+        "labelBefore": "Sparse EBSD sections → Q-RBSA reconstruction",
+        "labelAfter": "Reconstructed EBSD orientation map (Q-RBSA)",
         "description": [
-          "Our research focuses on finding and generating natural structures in high-dimensional, multi-model, and multi-scale Material datasets using Physics-based Machine Learning and Deep Learning to accelerate Material discovery and close the gap in the processing-structure-properties (PSP) relationship. Each time getting data from physical experiments are time-consuming and costly. Therefore numerical simulation tools are used to generate synthetic data. However, results from existing physics-based numerical simulation models are not up to mark and computationally infeasible at high resolution in space and time. We are designing neural network-based generative models using physics to generate synthetic materials from given properties and structures."
+          "We develop physics-aware machine learning for 3D materials microstructure: the arrangement of grains, crystal orientations, phases, and defects that governs how a material deforms and fails. Measuring microstructure in 3D is slow and expensive, and crystallographic data such as electron backscatter diffraction (EBSD) maps are not ordinary images, since every pixel is a crystal orientation with its own symmetry. Our methods build that physics into the learning.",
+          "Recent work includes <strong>Q-RBSA</strong>, a quaternion transformer that reconstructs high-resolution 3D EBSD volumes from sparsely sectioned data (<em>npj Computational Materials</em>, 2024); <strong>SG-SRAN</strong>, a compact, symmetry-aware network for EBSD super-resolution that transfers to alloys not seen in training; physics-based EBSD super-resolution (<em>npj Computational Materials</em>, 2022); generative models of 3D grain shapes; and an open Ti-6Al-4V 3D microstructure dataset that received the Best Paper Award at the ICML 2023 SynS &amp; ML workshop.",
+          "This work is done with Tresa Pollock's group in Materials and Samantha Daly's group in Mechanical Engineering at UCSB. Our models run in the browser as <a href=\"https://bisque2.ece.ucsb.edu/module_service/QRBSA/?wpublic=1\" target=\"_blank\" rel=\"noopener\">Q-RBSA</a> and <a href=\"https://bisque2.ece.ucsb.edu/module_service/EBSDSR_v2/?wpublic=1\" target=\"_blank\" rel=\"noopener\">EBSD-SR v2 (SG-SRAN)</a> modules in BisQue. Datasets, tools, and the wider collaboration are described on the <a href=\"https://bigdatahealth.ucsb.edu/research/materials-science-applied-research-bisque\" target=\"_blank\" rel=\"noopener\">Center for Multimodal Big Data Science and Healthcare</a> page."
         ]
       },
       {
@@ -44,8 +48,8 @@
         "imageBefore": "img/research/geospatial-before.png",
         "imageAfter": "img/research/geospatial-after.png",
         "description": [
-          "Our anomaly detection research focuses on identifying unusual patterns or outliers in visual data. We develop self-supervised and weakly supervised learning approaches that can detect anomalies with minimal labeled data, applicable to industrial quality control, security monitoring, and medical diagnostics.",
-          "Current projects include unsupervised anomaly detection in manufacturing, detection of rare events in surveillance footage, and identification of unusual patterns in medical images that may indicate disease. Our methods combine deep learning with statistical approaches to achieve reliable detection with low false alarm rates.",
+          "Our geospatial research develops scalable methods for large spatial and spatiotemporal datasets. A main thread uses Reeb graphs to model patterns of life in human movement: ReeFRAME captures population-level and individual patterns in GPS trajectories from hundreds of thousands of agents, and ReeSPOT encodes deviations from a person's day-to-day routine, supporting anomaly detection at scale.",
+          "We also apply deep learning to remote sensing, including MethaneMapper, a hyperspectral transformer that detects and quantifies methane emissions in airborne imaging-spectrometer data (CVPR 2023).",
           "Image credit: <a href=\"https://www.nytimes.com/interactive/2019/12/30/us/2019-year-in-graphics.html\" target=\"_blank\" rel=\"noopener\"> New York Times</a>"
         ]
       }

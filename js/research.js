@@ -64,6 +64,8 @@ function displayResearchProjects(projects, container) {
             <div class="research-image">
                 <div class="research-image-before" style="background-image: url('${project.imageBefore}')"></div>
                 <div class="research-image-after" style="background-image: url('${project.imageAfter}')"></div>
+                ${project.labelBefore ? `<span class="image-label before-label">${project.labelBefore}</span>` : ''}
+                ${project.labelAfter ? `<span class="image-label after-label">${project.labelAfter}</span>` : ''}
             </div>
             <div class="research-content">
                 <h3>${project.title}</h3>
